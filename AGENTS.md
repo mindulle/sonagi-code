@@ -1,6 +1,6 @@
 # sonagi-playgrounds — code (WASM · JupyterLite)
 
-- **공개 표면:** https://code.sonagi.space (Cloudflare Pages 프로젝트 `sonagi-code`)
+- **공개 표면:** https://code.sonagi.space (Workers `sonagi-pages-router` → Pages `sonagi-code`)
 - **Plane:** `PLAY`
 - **저장소 이름:** `sonagi-playgrounds` (레거시 이름, 제품명은 code)
 
