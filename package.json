@@ -1,7 +1,7 @@
 {
-  "name": "sonagi-playgrounds",
+  "name": "sonagi-code",
   "version": "1.0.0",
-  "description": "Sonagi Playgrounds - Code Execution Sandbox using Cloudflare Workers",
+  "description": "Sonagi Code - Code Execution Sandbox using Cloudflare Workers",
   "main": "src/index.ts",
   "directories": {
     "example": "examples"
@@ -18,16 +18,16 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mindulle/sonagi-playgrounds.git"
+    "url": "git+https://github.com/mindulle/sonagi-code.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "bugs": {
-    "url": "https://github.com/mindulle/sonagi-playgrounds/issues"
+    "url": "https://github.com/mindulle/sonagi-code/issues"
   },
-  "homepage": "https://github.com/mindulle/sonagi-playgrounds#readme",
+  "homepage": "https://github.com/mindulle/sonagi-code#readme",
   "devDependencies": {
     "@cloudflare/vitest-pool-workers": "^0.18.0",
     "@cloudflare/workers-types": "^4.20260702.1",

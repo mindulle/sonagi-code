@@ -46,7 +46,7 @@ export default {
         }
 
         const encodedPath = examplePath.split('/').map(encodeURIComponent).join('/');
-        const contentsUrl = `https://api.github.com/repos/mindulle/sonagi-playgrounds/contents/examples/${encodedPath}`;
+        const contentsUrl = `https://api.github.com/repos/mindulle/sonagi-code/contents/examples/${encodedPath}`;
         const contentsResponse = await fetch(contentsUrl, { headers: githubHeaders });
 
         if (contentsResponse.status === 404) {
