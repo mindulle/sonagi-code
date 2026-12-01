@@ -54,7 +54,7 @@ JupyterLite 정적 사이트는 Cloudflare Pages 프로젝트 `sonagi-code`에 �
 ./scripts/publish-code.sh               # 빌드 + Cloudflare Pages 배포
 ```
 
-- 공개 주소: https://code.sonagi.space
+- 공개 주소: https://code.sonagi.space (Cloudflare Workers `sonagi-pages-router`가 Pages `sonagi-code`로 프록시)
 - 빌드 산출물: `dist/` (git 제외)
 - GitHub Pages 배포(`.github/workflows/deploy-jupyterlite.yml`)는 Pages 이전이 검증될 때까지 백업으로 유지한다.
 - `lab.sonagi.space`는 내부 서비스용 이름이므로 이 사이트에 쓰지 않는다.
