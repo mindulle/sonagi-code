@@ -1,4 +1,6 @@
-# 🌩️ Sonagi Playgrounds
+# 🌩️ Sonagi Playgrounds — code
+
+**공개 표면:** https://code.sonagi.space · **Plane:** `PLAY` · **저장소 이름:** `sonagi-playgrounds` (레거시, 제품명은 code)
 
 **Sonagi Playgrounds**는 프론트엔드 UI 컴포넌트, 인터랙션 패턴, 바닐라 JS 로직 등 다양한 예제와 보일러플레이트를 모아둔 **단일 진실의 원천(SSOT, Single Source of Truth)** 저장소입니다.
 
@@ -42,3 +44,17 @@
 
 **Preview 전용 모드 (UI 없는 클린 렌더링):**
 URL 끝에 `?view=preview` 파라미터를 추가하여 무거운 에디터 UI 없이 순수 결과물만 Iframe으로 임베드할 수 있습니다.
+
+## 🌐 배포 (code.sonagi.space)
+
+JupyterLite 정적 사이트는 Cloudflare Pages 프로젝트 `sonagi-code`에 배포한다.
+
+```bash
+./scripts/publish-code.sh --no-deploy   # JupyterLite 빌드만
+./scripts/publish-code.sh               # 빌드 + Cloudflare Pages 배포
+```
+
+- 공개 주소: https://code.sonagi.space
+- 빌드 산출물: `dist/` (git 제외)
+- GitHub Pages 배포(`.github/workflows/deploy-jupyterlite.yml`)는 Pages 이전이 검증될 때까지 백업으로 유지한다.
+- `lab.sonagi.space`는 내부 서비스용 이름이므로 이 사이트에 쓰지 않는다.
