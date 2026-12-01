@@ -1,0 +1,16 @@
+{
+  "name": "hono-api-template",
+  "version": "1.0.0",
+  "description": "A minimal Hono API with a static HTML frontend for Sandbox",
+  "main": "index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify"
+  },
+  "dependencies": {
+    "hono": "^4.0.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.107.0"
+  }
+}

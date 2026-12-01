@@ -1,0 +1,9 @@
+name = "hono-api-template"
+main = "index.ts"
+compatibility_date = "2026-12-01"
+
+# index.html을 문자열로 import하기 위한 Text 모듈 규칙.
+[[rules]]
+type = "Text"
+globs = ["**/*.html"]
+fallthrough = true
