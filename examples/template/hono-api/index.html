@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hono API Template</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 800px; margin: 0 auto; padding: 2rem; }
+    h1 { color: #f48120; }
+    #result { background: #f4f4f4; padding: 1rem; border-radius: 4px; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <h1>Hono API Sandbox Template</h1>
+  <p>This is a minimal frontend hitting a Hono backend API.</p>
+  
+  <button id="fetchBtn">Fetch /api/hello</button>
+  
+  <div style="margin-top: 1rem;">
+    <strong>API Response:</strong>
+    <pre id="result">Waiting...</pre>
+  </div>
+
+  <script>
+    document.getElementById('fetchBtn').addEventListener('click', async () => {
+      const resultEl = document.getElementById('result');
+      resultEl.textContent = 'Fetching...';
+      try {
+        // Adjust the URL if the API is hosted on a different path
+        const res = await fetch('/api/hello');
+        const data = await res.json();
+        resultEl.textContent = JSON.stringify(data, null, 2);
+      } catch (err) {
+        resultEl.textContent = 'Error: ' + err.message;
+      }
+    });
+  </script>
+</body>
+</html>
