@@ -1,8 +1,8 @@
-# sonagi-playgrounds — code (WASM · JupyterLite)
+# sonagi-code — code (WASM · JupyterLite)
 
-- **공개 표면:** https://code.sonagi.space (Workers `sonagi-pages-router` → Pages `sonagi-code`)
+- **공개 표면:** https://code.sonagi.space (Cloudflare Pages `sonagi-code`, direct CNAME)
 - **Plane:** `PLAY`
-- **저장소 이름:** `sonagi-playgrounds` (레거시 이름, 제품명은 code)
+- **저장소 이름:** `sonagi-code` (구 `sonagi-playgrounds`)
 
 ## 역할
 
@@ -17,5 +17,5 @@
 ## 이름 규칙
 
 `lab.sonagi.space`는 내부 서비스(`*.lab.sonagi.space`)용 이름이다. 이 저장소의 공개 주소로 쓰지 않는다.
-GitHub Pages(`mindulle.github.io/sonagi-playgrounds`)는 Pages 이전이 검증될 때까지 백업으로 둔다.
-저장소/Pages 프로젝트 이름을 `sonagi-code`로 바꾸는 일은 OPS 리네임 이슈에서 다룬다.
+GitHub Pages(`mindulle.github.io/sonagi-code`)는 Pages 이전이 검증될 때까지 백업으로 둔다.
+저장소와 Pages 프로젝트 이름은 `sonagi-code`다.
