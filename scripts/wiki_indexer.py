@@ -5,7 +5,7 @@ import pickle
 from tqdm import tqdm
 from sentence_transformers import SentenceTransformer
 
-WIKI_ROOT = "20_Wiki"
+WIKI_ROOTS = ("01_Projects", "02_Areas", "03_Resources", "04_Archives")
 INDEX_PATH = "00_System/_executables/wiki_index.faiss"
 METADATA_PATH = "00_System/_executables/wiki_metadata.pkl"
 MODEL_NAME = "all-MiniLM-L6-v2"
@@ -41,10 +41,11 @@ def build_index():
     
     # 1. Collect and Chunk
     files_to_process = []
-    for root, dirs, files in os.walk(WIKI_ROOT):
-        for file in files:
-            if file.endswith(".md"):
-                files_to_process.append(os.path.join(root, file))
+    for wiki_root in WIKI_ROOTS:
+        for root, dirs, files in os.walk(wiki_root):
+            for file in files:
+                if file.endswith(".md"):
+                    files_to_process.append(os.path.join(root, file))
     
     print(f"Found {len(files_to_process)} files. Chunking...")
     for file_path in tqdm(files_to_process):

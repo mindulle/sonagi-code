@@ -5,7 +5,7 @@ import subprocess
 from watchdog.observers import Observer
 from watchdog.events import FileSystemEventHandler
 
-WATCH_DIRS = ["10_Sources", "20_Wiki"]
+WATCH_DIRS = ["01_Projects", "02_Areas", "03_Resources", "04_Archives"]
 INDEXER_SCRIPT = "00_System/scripts/wiki_indexer.py"
 COOLDOWN = 10  # Seconds to wait before re-indexing to handle bulk changes
 
