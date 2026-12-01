@@ -9,17 +9,17 @@ const originalContent = content;
 // Replace CodeSandbox URLs
 content = content.replace(
   /https:\/\/codesandbox\.io\/s\/github\/hotssi\/sandbox\/tree\/master\//g,
-  'https://codesandbox.io/s/github/mindulle/sonagi-playgrounds/tree/main/examples/'
+  'https://codesandbox.io/s/github/mindulle/sonagi-code/tree/main/examples/'
 );
 
 // Replace GitHub URLs
 content = content.replace(
   /https:\/\/github\.com\/hotssi\/sandbox/g,
-  'https://github.com/mindulle/sonagi-playgrounds'
+  'https://github.com/mindulle/sonagi-code'
 );
 
 // Replace plain text mentions
-content = content.replace(/hotssi\/sandbox/g, 'sonagi-playgrounds');
+content = content.replace(/hotssi\/sandbox/g, 'sonagi-code');
 
 if (content !== originalContent) {
   fs.writeFileSync(filePath, content, 'utf-8');

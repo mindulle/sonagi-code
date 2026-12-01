@@ -1,8 +1,8 @@
-# Skill: sonagi-playgrounds
+# Skill: sonagi-code
 
 ## 1. 개요 (Overview)
 
-`sonagi-playgrounds`는 Cloudflare Workers 환경에서 구동되는 동적 샌드박스 백엔드(API) 서비스입니다. GitHub에 등록된 바닐라 예제 코드를 CodeSandbox, 혹은 자체 Sandbox 환경으로 동적 변환하여 제공하는 역할을 담당합니다.
+`sonagi-code`는 Cloudflare Workers 환경에서 구동되는 동적 샌드박스 백엔드(API) 서비스입니다. GitHub에 등록된 바닐라 예제 코드를 CodeSandbox, 혹은 자체 Sandbox 환경으로 동적 변환하여 제공하는 역할을 담당합니다.
 
 ## 2. 테스트 환경 (Testing)
 

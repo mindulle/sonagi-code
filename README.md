@@ -38,7 +38,7 @@
 원하는 예제의 GitHub 경로를 CodeSandbox URL 규칙에 맞춰 호출하면 서버 없이 즉시 브라우저 상에서 빌드 및 실행됩니다.
 
 **URL 구조:**
-`https://codesandbox.io/s/github/mindulle/sonagi-playgrounds/tree/main/examples/{분류}/{예제명}`
+`https://codesandbox.io/s/github/mindulle/sonagi-code/tree/main/examples/{분류}/{예제명}`
 
 **Preview 전용 모드 (UI 없는 클린 렌더링):**
 URL 끝에 `?view=preview` 파라미터를 추가하여 무거운 에디터 UI 없이 순수 결과물만 Iframe으로 임베드할 수 있습니다.

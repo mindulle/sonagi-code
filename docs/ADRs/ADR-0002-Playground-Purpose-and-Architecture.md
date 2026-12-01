@@ -9,7 +9,7 @@ tags: [adr, architecture, playgrounds, education, monorepo]
 
 ## 1. 배경 및 고민 (Context & Problem Statement)
 
-`sonagi-playgrounds` (구 `hotssi/sandbox`) 저장소를 웹 위키(LLM-Wiki) 등에 임베드하여 제공하기 위한 아키텍처 논의 중, 다음과 같은 본질적인 고민이 제기되었습니다.
+`sonagi-code` (구 `hotssi/sandbox`) 저장소를 웹 위키(LLM-Wiki) 등에 임베드하여 제공하기 위한 아키텍처 논의 중, 다음과 같은 본질적인 고민이 제기되었습니다.
 
 1. **올인원 샌드박스의 부재**: Replit처럼 백엔드/프론트엔드를 모두 커버하는 크로스플랫폼 올인원 도구가 있지만, 이를 프로그래매틱하게 제어하거나 무제한/무료로 외부(위키)에 임베드하기에는 요금제 및 로그인 장벽(UX 저하)이 존재함.
 2. **E2B 등 AI 샌드박스의 한계**: E2B는 OpenHands 등 자율 AI 에이전트의 백엔드 실행/검증 인프라로는 완벽하지만, 독자(사람)를 위한 프론트엔드 에디터 UI가 없어 교육용 임베드에는 부적합함.
@@ -18,7 +18,7 @@ tags: [adr, architecture, playgrounds, education, monorepo]
 
 ## 2. 결정 사항 (Decision)
 
-위 논의를 바탕으로 `sonagi-playgrounds`의 역할과 아키텍처를 다음과 같이 명확히 확정합니다.
+위 논의를 바탕으로 `sonagi-code`의 역할과 아키텍처를 다음과 같이 명확히 확정합니다.
 
 ### 2.1. 프로젝트 용도의 명확한 한정: "교육 및 시연 전용 (Read & Run Only)"
 * **웹 샌드박스의 역할**: 샌드박스는 철저히 방문자(독자)가 **결과물을 1초 만에 확인하고 가볍게 테스트해보는 '소비용/교육용' 공간**으로만 한정합니다. 웹에서 코드를 수정하여 원본 저장소에 반영(Commit)하는 기능은 배제합니다.
