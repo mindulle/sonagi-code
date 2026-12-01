@@ -1,6 +1,6 @@
 # 🌩️ Sonagi Playgrounds — code
 
-**공개 표면:** https://code.sonagi.space · **Plane:** `PLAY` · **저장소 이름:** `sonagi-playgrounds` (레거시, 제품명은 code)
+**공개 표면:** https://code.sonagi.space · **Plane:** `PLAY` · **저장소 이름:** `sonagi-code` (구 `sonagi-playgrounds`)
 
 **Sonagi Playgrounds**는 프론트엔드 UI 컴포넌트, 인터랙션 패턴, 바닐라 JS 로직 등 다양한 예제와 보일러플레이트를 모아둔 **단일 진실의 원천(SSOT, Single Source of Truth)** 저장소입니다.
 
