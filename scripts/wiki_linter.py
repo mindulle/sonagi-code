@@ -2,12 +2,16 @@ import os
 import re
 import yaml
 
-WIKI_ROOT = "20_Wiki"
+WIKI_ROOTS = ("01_Projects", "02_Areas", "03_Resources", "04_Archives")
 PERSONAL_DIR = "_personal"
+
+def walk_wiki():
+    for wiki_root in WIKI_ROOTS:
+        yield from os.walk(wiki_root)
 
 def get_all_valid_pages():
     pages = {}
-    for root, dirs, files in os.walk(WIKI_ROOT):
+    for root, dirs, files in walk_wiki():
         for file in files:
             if file.endswith(".md"):
                 name = file[:-3]
@@ -24,7 +28,7 @@ def check_visibility():
     
     frontmatter_pattern = re.compile(r'^---(.*?)---', re.DOTALL)
     
-    for root, dirs, files in os.walk(WIKI_ROOT):
+    for root, dirs, files in walk_wiki():
         is_personal_folder = PERSONAL_DIR in root
         for file in files:
             if not file.endswith(".md"):
@@ -79,7 +83,7 @@ def check_links():
     link_pattern = re.compile(r'\[\[(.*?)\]\]')
     
     print("\n--- Scanning for Broken Links (Case Insensitive) ---")
-    for root, dirs, files in os.walk(WIKI_ROOT):
+    for root, dirs, files in walk_wiki():
         for file in files:
             if not file.endswith(".md"):
                 continue
@@ -105,7 +109,7 @@ def check_links():
 def check_duplicates():
     print("\n--- Scanning for Potential Duplicates (Case Insensitive) ---")
     pages = {}
-    for root, dirs, files in os.walk(WIKI_ROOT):
+    for root, dirs, files in walk_wiki():
         for file in files:
             if file.endswith(".md"):
                 name_lower = file[:-3].lower()

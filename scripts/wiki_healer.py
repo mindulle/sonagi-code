@@ -1,11 +1,15 @@
 import os
 import re
 
-WIKI_ROOT = "20_Wiki"
+WIKI_ROOTS = ("01_Projects", "02_Areas", "03_Resources", "04_Archives")
+
+def walk_wiki():
+    for wiki_root in WIKI_ROOTS:
+        yield from os.walk(wiki_root)
 
 def get_all_valid_pages():
     pages = {} # Lowercase target -> Actual Filename
-    for root, dirs, files in os.walk(WIKI_ROOT):
+    for root, dirs, files in walk_wiki():
         for file in files:
             if file.endswith(".md"):
                 name = file[:-3]
@@ -24,7 +28,7 @@ def heal_links():
     link_pattern = re.compile(r'\[\[(.*?)\]\]')
     
     print("--- Healing Broken Links ---")
-    for root, dirs, files in os.walk(WIKI_ROOT):
+    for root, dirs, files in walk_wiki():
         for file in files:
             if not file.endswith(".md"):
                 continue
