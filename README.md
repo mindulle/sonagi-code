@@ -1,6 +1,10 @@
 # 🌩️ Sonagi Playgrounds — code
 
-**공개 표면:** https://code.sonagi.space · **Plane:** `PLAY` · **저장소 이름:** `sonagi-code` (구 `sonagi-playgrounds`)
+> **Retirement notice (2026-12-25, Item 184)** — The `code.sonagi.space` custom domain (Cloudflare Pages) is retired (410 Gone) in favor of the owner-only private IDE `https://ide.sonagi.space` (Cloudflare Access Google IdP + 2nd-layer code-server auth). This GitHub repository (`mindulle/sonagi-code`) remains **public and unarchived** to preserve StackBlitz/CodeSandbox and GitHub Pages (`https://mindulle.github.io/sonagi-code`) academic example links.
+>
+> **퇴역 안내 (2026-12-25, Item 184)** — `code.sonagi.space` 공개 도메인은 퇴역(410 Gone)했고, 실행형 IDE는 소유자 전용 `https://ide.sonagi.space`(Cloudflare Access)로 대체했다. 이 GitHub 저장소(`mindulle/sonagi-code`)는 StackBlitz/CodeSandbox와 GitHub Pages(`https://mindulle.github.io/sonagi-code`) Academic 예제 링크 보존을 위해 **공개·비아카이브** 상태로 유지한다.
+
+**공개 저장소:** `mindulle/sonagi-code` (StackBlitz/CodeSandbox·GitHub Pages) · **퇴역 도메인:** `code.sonagi.space` (410 Gone) · **격리 IDE:** `https://ide.sonagi.space` (비공개·Cloudflare Access) · **Plane:** `PLAY` · **저장소 이름:** `sonagi-code` (구 `sonagi-playgrounds`)
 
 **Sonagi Playgrounds**는 프론트엔드 UI 컴포넌트, 인터랙션 패턴, 바닐라 JS 로직 등 다양한 예제와 보일러플레이트를 모아둔 **단일 진실의 원천(SSOT, Single Source of Truth)** 저장소입니다.
 
@@ -45,16 +49,16 @@
 **Preview 전용 모드 (UI 없는 클린 렌더링):**
 URL 끝에 `?view=preview` 파라미터를 추가하여 무거운 에디터 UI 없이 순수 결과물만 Iframe으로 임베드할 수 있습니다.
 
-## 🌐 배포 (code.sonagi.space)
+## 🌐 퇴역한 배포 (`code.sonagi.space`, 410 Gone)
 
-JupyterLite 정적 사이트는 Cloudflare Pages 프로젝트 `sonagi-code`에 배포한다.
+`code.sonagi.space` 공개 도메인은 2026-12-25 퇴역(410 Gone)했다. 배포 스크립트와 워크플로는 역사·롤백 참고용으로 남겨 두며, 퇴역 도메인으로 재배포하지 않는다. 공개 예제는 StackBlitz/CodeSandbox와 GitHub Pages(`https://mindulle.github.io/sonagi-code`) Academic 링크로 유지한다.
 
 ```bash
 ./scripts/publish-code.sh --no-deploy   # JupyterLite 빌드만
 ./scripts/publish-code.sh               # 빌드 + Cloudflare Pages 배포
 ```
 
-- 공개 주소: https://code.sonagi.space (Cloudflare Workers `sonagi-pages-router`가 Pages `sonagi-code`로 프록시)
+- 퇴역 공개 주소: `https://code.sonagi.space` (410 Gone, Cloudflare Pages custom domain/DNS 퇴역)
 - 빌드 산출물: `dist/` (git 제외)
-- GitHub Pages 배포(`.github/workflows/deploy-jupyterlite.yml`)는 Pages 이전이 검증될 때까지 백업으로 유지한다.
+- GitHub Pages 배포(`.github/workflows/deploy-jupyterlite.yml`)는 Academic 예제 링크 보존을 위해 유지한다.
 - `lab.sonagi.space`는 내부 서비스용 이름이므로 이 사이트에 쓰지 않는다.
