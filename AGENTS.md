@@ -1,6 +1,12 @@
 # sonagi-code — code (WASM · JupyterLite)
 
-- **공개 표면:** https://code.sonagi.space (Cloudflare Pages `sonagi-code`, direct CNAME)
+> **Retirement notice (2026-12-25, Item 184)** — The `code.sonagi.space` custom domain (Cloudflare Pages) is retired (410 Gone) in favor of the owner-only private IDE `https://ide.sonagi.space` (Cloudflare Access Google IdP + 2nd-layer code-server auth). This GitHub repository (`mindulle/sonagi-code`) remains **public and unarchived** to preserve StackBlitz/CodeSandbox and GitHub Pages (`https://mindulle.github.io/sonagi-code`) academic example links.
+>
+> **퇴역 안내 (2026-12-25, Item 184)** — `code.sonagi.space` 공개 도메인은 퇴역(410 Gone)했고, 실행형 IDE는 소유자 전용 `https://ide.sonagi.space`(Cloudflare Access)로 대체했다. 이 GitHub 저장소(`mindulle/sonagi-code`)는 StackBlitz/CodeSandbox와 GitHub Pages(`https://mindulle.github.io/sonagi-code`) Academic 예제 링크 보존을 위해 **공개·비아카이브** 상태로 유지한다.
+
+- **공개 저장소·예제:** `mindulle/sonagi-code` (StackBlitz/CodeSandbox·GitHub Pages)
+- **퇴역 도메인:** `code.sonagi.space` (410 Gone, Cloudflare Pages custom domain/DNS 퇴역)
+- **격리 IDE:** `https://ide.sonagi.space` (비공개·Cloudflare Access)
 - **Plane:** `PLAY`
 - **저장소 이름:** `sonagi-code` (구 `sonagi-playgrounds`)
 
@@ -17,5 +23,5 @@
 ## 이름 규칙
 
 `lab.sonagi.space`는 내부 서비스(`*.lab.sonagi.space`)용 이름이다. 이 저장소의 공개 주소로 쓰지 않는다.
-GitHub Pages(`mindulle.github.io/sonagi-code`)는 Pages 이전이 검증될 때까지 백업으로 둔다.
+GitHub Pages(`mindulle.github.io/sonagi-code`)는 Academic 예제 링크 보존을 위해 유지한다.
 저장소와 Pages 프로젝트 이름은 `sonagi-code`다.
